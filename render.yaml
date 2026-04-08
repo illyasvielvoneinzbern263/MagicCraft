@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: magicraft-backend
+    env: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    plan: free
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGIN
+        value: https://your-cloudflare-pages-domain.pages.dev
